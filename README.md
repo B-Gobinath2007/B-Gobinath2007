@@ -1,14 +1,8 @@
-![Gobinath B](./banner.svg)
-
-<p align="center">
-  <strong>AI Product &amp; Full-Stack Developer | AI Engineer Aspirant | ML Engineer</strong><br>
-  Generative AI | Agentic AI &amp; Multi-Agent Systems | MERN Stack<br>
-  Core AI | AI Agents | Building AI-Powered Products
-</p>
+![Gobinath B — AI Product & Full-Stack Developer | AI Engineer Aspirant | ML Engineer · Generative AI | Agentic AI & Multi-Agent Systems | MERN Stack · Core AI | AI Agents | Building AI-Powered Products](./banner.svg)
 
 ![Pixel art of a developer coding at dusk as three drones cross the Chennai skyline](./night.gif)
 
-![Hi, I’m Gobinath. I build web apps and teach virtual drones to search together.](./intro.svg)
+![3rd Year AI/ML Student · Open to Internship Opportunities · AI Product Engineer · MERN Stack Developer · GenAI Architect · Agentic AI & Multi-Agent Systems](./intro.svg)
 
 <p align="center">
 <a href="https://gobinath-b-studio.vercel.app/"><img src="./portfolio.svg" width="440" alt="Portfolio · GOBINATH-B-STUDIO.VERCEL.APP"></a> <a href="https://linkedin.com/in/gobinath-b-08a596326"><img src="./linkedin.svg" width="344" alt="Linkedin · GOBINATH-B-08A596326"></a><br>
