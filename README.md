@@ -28,12 +28,13 @@ Open to  : Internships & collaborations
 
 <br clear="right">
 
-- 🎓 I’m a **third-year AI/ML student** interested in how intelligent systems make decisions.
-- 🚁 In **[SwarmRL](https://github.com/B-Gobinath2007/SwarmRL-3D-Drone-Swarm-Simulator)**, I’m exploring how teams of drones can search a disaster zone without repeating each other’s work.
-- 💻 I build **MERN stack** apps with MongoDB, Express, React and Node.js.
-- 🧠 I’m learning how **generative AI and multi-agent systems** can help people search documents and coordinate tasks.
-- 🏅 I’ve completed **Networking Devices and Initial Configuration** through Cisco and **Generative AI** through Udemy.
-- 🤝 I’m [open to internships and collaborations](mailto:gopinath2112007@gmail.com) in **AI engineering and full-stack development**.
+- 🎓 I’m a **third-year Artificial Intelligence and Machine Learning engineering student** passionate about building intelligent systems that solve real-world problems.
+- 🚁 Through [**SwarmRL — 3D Drone Swarm Simulator**](https://github.com/B-Gobinath2007/SwarmRL-3D-Drone-Swarm-Simulator), I’m exploring multi-agent reinforcement learning, autonomous drone coordination, and intelligent disaster-response systems.
+- 💻 I develop web applications using the **MERN stack — MongoDB, Express.js, React.js, and Node.js**, combining practical functionality with clean, user-friendly interfaces.
+- 🧠 I’m exploring **Generative AI, Retrieval-Augmented Generation (RAG), and multi-agent systems** to build smarter solutions for document search, information retrieval, and automated task coordination.
+- 🏅 I’ve completed certifications in **Networking Devices and Initial Configuration** through Cisco and **Generative AI** through Udemy.
+- 🚀 I believe in **learning by building, solving problems, and continuously improving my technical skills** to turn innovative ideas into practical solutions.
+- 🤝 I’m open to **internships, collaborative projects, and opportunities** in AI/ML engineering, Generative AI, and full-stack development.
 
 ## 🛠️ Tech stack & tools
 
