@@ -1,11 +1,18 @@
-![Gobinath B • AI/ML and full-stack development • Chennai](./banner.svg)
+![Gobinath B](./banner.svg)
+
+<p align="center">
+  <strong>AI Product &amp; Full-Stack Developer | AI Engineer Aspirant | ML Engineer</strong><br>
+  Generative AI | Agentic AI &amp; Multi-Agent Systems | MERN Stack<br>
+  Core AI | AI Agents | Building AI-Powered Products
+</p>
 
 ![Pixel art of a developer coding at dusk as three drones cross the Chennai skyline](./night.gif)
 
 ![Hi, I’m Gobinath. I build web apps and teach virtual drones to search together.](./intro.svg)
 
 <p align="center">
-<a href="https://gobinath-b-studio.vercel.app/"><img src="./portfolio.svg" alt="Portfolio" height="34"></a> <a href="https://gobinath-b-studio.vercel.app/resume.pdf"><img src="./resume.svg" alt="Résumé" height="34"></a> <a href="https://linkedin.com/in/gobinath-b-08a596326"><img src="./linkedin.svg" alt="LinkedIn" height="34"></a> <a href="mailto:gopinath2112007@gmail.com"><img src="./email.svg" alt="Email" height="34"></a>
+<a href="https://gobinath-b-studio.vercel.app/"><img src="./portfolio.svg" width="440" alt="Portfolio · GOBINATH-B-STUDIO.VERCEL.APP"></a> <a href="https://linkedin.com/in/gobinath-b-08a596326"><img src="./linkedin.svg" width="344" alt="Linkedin · GOBINATH-B-08A596326"></a><br>
+<a href="https://github.com/B-Gobinath2007"><img src="./github.svg" width="275" alt="Github · B-GOBINATH2007"></a> <a href="mailto:gopinath2112007@gmail.com"><img src="./email.svg" width="383" alt="Email · GOPINATH2112007@GMAIL.COM"></a>
 </p>
 
 ## 👨‍💻 Who am I?
@@ -86,5 +93,7 @@ I’m exploring that question with multi-agent reinforcement learning. A PyTorch
 - **Expected 2028 · Sri Sairam Institute of Technology** — B.E. in Artificial Intelligence and Machine Learning.
 
 ## 🤝 Let’s build together
+
+[View my résumé](https://gobinath-b-studio.vercel.app/resume.pdf)
 
 Have a simulation you want to visualize or a dataset you want to explore? [Tell me what you’re working on.](mailto:gopinath2112007@gmail.com)
