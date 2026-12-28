@@ -75,6 +75,10 @@ I’m exploring that question with multi-agent reinforcement learning. A PyTorch
 
 ![Contributions, active days and longest streak over the past year](./activity.svg)
 
+### 📊 GitHub Analytics<br><img src="./section-line.svg" width="100%" alt="">
+
+![Total contributions, current and longest streaks, and daily contributions over the last 31 days](./analytics.svg)
+
 ### 🏆 Achievements & certifications<br><img src="./section-line.svg" width="100%" alt="">
 
 | Highlight | Details |

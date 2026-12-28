@@ -1,0 +1,21 @@
+name: Refresh GitHub Analytics
+on:
+  workflow_dispatch:
+  push:
+    paths: ['analytics.py', '.github/workflows/analytics.yml']
+    branches: [main]
+  schedule:
+    - cron: '41 6 * * *'
+permissions:
+  contents: write
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 analytics.py
+      - run: |
+          git add analytics.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh GitHub Analytics"
+          git push
