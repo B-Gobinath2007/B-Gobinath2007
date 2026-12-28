@@ -2,7 +2,7 @@
 
 ![Pixel art of a developer coding at dusk as three drones cross the Chennai skyline](./night.gif)
 
-![3rd Year AI/ML Student · Open to Internship Opportunities · AI Product Engineer · MERN Stack Developer · GenAI Architect · Agentic AI & Multi-Agent Systems](./intro.svg)
+![3rd Year AIML Student · Open to Internship Opportunities · AI Product Engineer · MERN Stack Developer · GenAI Architect · Agentic AI & Multi-Agent Systems](./roles-aiml.gif)
 
 <p align="center">
 <a href="https://gobinath-b-studio.vercel.app/"><img src="./portfolio.svg" width="440" alt="Portfolio · GOBINATH-B-STUDIO.VERCEL.APP"></a> <a href="https://linkedin.com/in/gobinath-b-08a596326"><img src="./linkedin.svg" width="344" alt="Linkedin · GOBINATH-B-08A596326"></a><br>
