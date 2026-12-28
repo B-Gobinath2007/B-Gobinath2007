@@ -9,7 +9,7 @@ assert len(days)>=350 and all(i in tips for _,i,_ in days)
 counts=[int(tips[i].split()[0].replace(',','')) if tips[i][0].isdigit() else 0 for _,i,_ in days]
 runs=[len(list(g)) for active,g in groupby(counts,key=bool) if active]
 svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 222"><rect width="900" height="222" rx="18" fill="#100f24"/><g font-family="Verdana,sans-serif" fill="#eeeaff">']
-for x,n,label in [(30,sum(counts),'contributions'),(330,sum(map(bool,counts)),'active days'),(625,max(runs,default=0),'best streak Â· days')]:
+for x,n,label in [(30,sum(counts),'contributions · past year'),(330,sum(map(bool,counts)),'active days'),(625,max(runs,default=0),'best streak Â· days')]:
     svg.append(f'<text x="{x}" y="48" font-size="30" font-weight="bold">{n}</text><text x="{x}" y="72" font-size="16" fill="#c6bdfa">{label}</text>')
 colors=['#282642','#504290','#7859de','#a78bfa','#5ce8ce']
 for date,i,l in days:
