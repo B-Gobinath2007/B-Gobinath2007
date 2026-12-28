@@ -9,7 +9,7 @@
 <a href="https://github.com/B-Gobinath2007"><img src="./github.svg" width="275" alt="Github · B-GOBINATH2007"></a> <a href="mailto:gopinath2112007@gmail.com"><img src="./email.svg" width="383" alt="Email · GOPINATH2112007@GMAIL.COM"></a>
 </p>
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me<br><img src="./section-line.svg" width="100%" alt="">
 
 <img align="right" width="40%" src="./ai-lab.gif" alt="Animated robot coding beside a neural network under a moonlit sky">
 
@@ -39,7 +39,7 @@ Open to  : Internships & collaborations
 - 🚀 I believe in **learning by building, solving problems, and continuously improving my technical skills** to turn innovative ideas into practical solutions.
 - 🤝 I’m open to **internships, collaborative projects, and opportunities** in AI/ML engineering, Generative AI, and full-stack development.
 
-## 🛠️ Tech stack & tools
+### 🛠️ Tech stack & tools<br><img src="./section-line.svg" width="100%" alt="">
 
 ![Python, PyTorch, FastAPI, TypeScript, React, Node.js, PostgreSQL, MongoDB, Docker and Git](https://skillicons.dev/icons?i=python,pytorch,fastapi,ts,react,nodejs,postgres,mongodb,docker,git&theme=dark)
 
@@ -49,20 +49,20 @@ Open to  : Internships & collaborations
 | Interfaces & visualization | TypeScript, React, Three.js, Streamlit |
 | APIs & storage | FastAPI, Node.js, Express, PostgreSQL, MongoDB |
 
-## 🚀 What I build
+### 🚀 What I build<br><img src="./section-line.svg" width="100%" alt="">
 
 **[SwarmRL](https://github.com/B-Gobinath2007/SwarmRL-3D-Drone-Swarm-Simulator)** · How can 50 drones search a disaster zone without covering the same ground twice?
 
 I’m exploring that question with multi-agent reinforcement learning. A PyTorch training pipeline teaches the drones to coordinate, and a FastAPI WebSocket connection streams their movements into a Three.js simulation.
 
-### Try my projects
+#### Try my projects
 
 | [ArchintX Careers ↗](https://archintx-skill-advisor.vercel.app/) | [Gobinath B Studio ↗](https://gobinath-b-studio.vercel.app/) |
 | :--- | :--- |
 | [![ArchintX job search and filters](./archintx-skill-advisor.png)](https://archintx-skill-advisor.vercel.app/) | [![My personal portfolio homepage](./gobinath-b-studio.png)](https://gobinath-b-studio.vercel.app/) |
 | Compare a résumé with an open role and see which skills are missing. [View source](https://github.com/B-Gobinath2007/archintx-skill-advisor) | Explore my projects, experience and services on a site built with React and TypeScript. [View source](https://github.com/B-Gobinath2007/gobinath-b-studio) |
 
-### Explore the models
+#### Explore the models
 
 [![Handwritten digits with true and predicted labels](https://raw.githubusercontent.com/B-Gobinath2007/digit-recognition-project/main/predictions.png)](https://colab.research.google.com/github/B-Gobinath2007/digit-recognition-project/blob/main/demo.ipynb)
 
@@ -71,11 +71,11 @@ I’m exploring that question with multi-agent reinforcement learning. A PyTorch
 - **[Leaf disease classification](https://github.com/B-Gobinath2007/Plant-Leaf-Disease-Prediction-Using-Deep-Learning)** — Upload a leaf in the local Streamlit app and compare its predicted class with the sample image.
 - **[Credit card fraud detection](https://github.com/B-Gobinath2007/credit_card_fraud_detection)** — Follow a sample transaction through a random forest trained with oversampling to address class imbalance.
 
-## 📊 GitHub activity
+### 📊 GitHub activity<br><img src="./section-line.svg" width="100%" alt="">
 
 ![Contributions, active days and longest streak over the past year](./activity.svg)
 
-## 🏆 Achievements & certifications
+### 🏆 Achievements & certifications<br><img src="./section-line.svg" width="100%" alt="">
 
 | Highlight | Details |
 | --- | --- |
@@ -83,13 +83,13 @@ I’m exploring that question with multi-agent reinforcement learning. A PyTorch
 | Cisco | Networking Devices and Initial Configuration |
 | Udemy | Generative AI |
 
-## 🌱 My developer journey
+### 🌱 My developer journey<br><img src="./section-line.svg" width="100%" alt="">
 
 - **Jan–Mar 2026 · PK Placement Services Ltd** — Built responsive pages and connected them to backend services during my full-stack internship.
 - **Started Jun 2026 · Kaashiv InfoTech** — Worked on data preparation and model evaluation as an AI intern.
 - **Expected 2028 · Sri Sairam Institute of Technology** — B.E. in Artificial Intelligence and Machine Learning.
 
-## 🤝 Let’s build together
+### 🤝 Let’s build together<br><img src="./section-line.svg" width="100%" alt="">
 
 [View my résumé](https://gobinath-b-studio.vercel.app/resume.pdf)
 

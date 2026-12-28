@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="base">
+      <stop stop-color="#aa89f9"/>
+      <stop offset=".45" stop-color="#8984ea"/>
+      <stop offset="1" stop-color="#59d8ce"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#ab84ff" stop-opacity="0"/>
+      <stop offset=".34" stop-color="#bc99ff"/>
+      <stop offset=".52" stop-color="#a6faff"/>
+      <stop offset=".72" stop-color="#58dfda"/>
+      <stop offset="1" stop-color="#58dfda" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect y="3" width="1200" height="2" rx="1" fill="url(#base)" opacity=".65"/>
+  <g>
+    <rect x="-360" width="360" height="8" rx="4" fill="url(#light)" opacity=".20"/>
+    <rect x="-360" y="2" width="360" height="4" rx="2" fill="url(#light)"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="1560 0" dur="5s" repeatCount="indefinite"/>
+  </g>
+</svg>
