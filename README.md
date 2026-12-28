@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="40%" src="./desk.svg" alt="Developer working with code and a live dashboard on two monitors">
+<img align="right" width="40%" src="./ai-lab.gif" alt="Animated robot coding beside a neural network under a moonlit sky">
 
 ```yaml
 Name     : Gobinath B
@@ -22,7 +22,10 @@ Location : Chennai, India
 
 Stack    : MERN, Python, PyTorch, FastAPI
 Building : SwarmRL drone simulator
-Goal     : AI Product Engineer
+Currently: >
+  Building AI products and MERN stack apps,
+  exploring ML, AI agents and agentic AI
+  systems, and learning DevOps.
 Open to  : Internships & collaborations
 ```
 
