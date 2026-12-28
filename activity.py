@@ -12,12 +12,20 @@ svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 222"><rect width=
 for x,n,label in [(30,sum(counts),'contributions · past year'),(330,sum(map(bool,counts)),'active days'),(625,max(runs,default=0),'best streak Â· days')]:
     svg.append(f'<text x="{x}" y="48" font-size="30" font-weight="bold">{n}</text><text x="{x}" y="72" font-size="16" fill="#c6bdfa">{label}</text>')
 colors=['#282642','#504290','#7859de','#a78bfa','#5ce8ce']
+# Synchronize color changes with the distance traveled along the snake path.
+width, step, rows = 827, 16, 7
+distance = rows * width + (rows - 1) * step
+
+def arrival(row, col):
+    x = col * 15.9
+    return (row * (width + step) + (x if row % 2 == 0 else width - x)) / distance
+
 for date,i,l in days:
     row,col=map(int,i.split('-')[-2:])
-    tick=(row*827+(col if row%2==0 else 52-col)*15.9+row*16)/5900
-    eat=f'<animate attributeName="fill" values="{colors[int(l)]};#282642;#282642;{colors[int(l)]}" keyTimes="0;{tick+.001:.5f};0.998;1" calcMode="discrete" dur="34s" repeatCount="indefinite"/>' if int(l) else ''
+    tick=max(.00001, arrival(row,col))
+    eat=f'<animate attributeName="fill" values="{colors[int(l)]};#282642;{colors[int(l)]}" keyTimes="0;{tick:.5f};1" calcMode="discrete" dur="34s" repeatCount="indefinite"/>' if int(l) else ''
     svg.append(f'<rect x="{30+col*15.9}" y="{93+row*16}" width="13" height="13" rx="3" fill="{colors[int(l)]}">{eat}</rect>')
-path='M36 99'+''.join(('H863' if r%2==0 else 'H36')+('v16' if r<6 else '') for r in range(7))
+path='M36 99'+''.join((f'H{36+width}' if r%2==0 else 'H36')+(f'v{step}' if r<rows-1 else '') for r in range(rows))
 
 for k in reversed(range(9)):
     body='<rect x="-7" y="-7" width="14" height="14" rx="5" fill="#66f5d1"/><circle cx="3" cy="-3" r="1.6"/><circle cx="3" cy="3" r="1.6"/>' if not k else f'<rect x="-6" y="-6" width="12" height="12" rx="4" fill="#{["53d9c5","42bebf","34a2bc","478acb","6971db","805de1","904ee0","a748d6"][k-1]}"/>'
