@@ -9,32 +9,31 @@
 <a href="https://github.com/B-Gobinath2007"><img src="./github.svg" width="275" alt="Github · B-GOBINATH2007"></a> <a href="mailto:gopinath2112007@gmail.com"><img src="./email.svg" width="383" alt="Email · GOPINATH2112007@GMAIL.COM"></a>
 </p>
 
-## 👨‍💻 Who am I?
+## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img align="right" width="40%" src="./desk.svg" alt="Developer working with code and a live dashboard on two monitors">
 
-### 👋 A little about me
+```yaml
+Name     : Gobinath B
+Degree   : B.E. in AI & Machine Learning
+College  : Sri Sairam Institute of Technology
+Year     : 3rd year · Class of 2028
+Location : Chennai, India
 
-I’m **Gobinath B**, an AI and machine learning student at **Sri Sairam Institute of Technology** in Chennai.
+Stack    : MERN, Python, PyTorch, FastAPI
+Building : SwarmRL drone simulator
+Goal     : AI Product Engineer
+Open to  : Internships & collaborations
+```
 
-I like seeing what a model gets wrong. When a classifier misreads a digit, I want to see the handwriting. When two drones cover the same ground, I want to watch their paths.
+<br clear="right">
 
-</td>
-<td width="50%" valign="top">
-
-### 🔭 On my desk
-
-**Building** · A 3D search simulator for teams of drones.
-
-**Learning** · How agents share a search area and how to stream their decisions to a browser.
-
-**Open to** · Collaborations on simulations, document search and data visualization.
-
-</td>
-</tr>
-</table>
+- 🎓 I’m a **third-year AI/ML student** interested in how intelligent systems make decisions.
+- 🚁 In **[SwarmRL](https://github.com/B-Gobinath2007/SwarmRL-3D-Drone-Swarm-Simulator)**, I’m exploring how teams of drones can search a disaster zone without repeating each other’s work.
+- 💻 I build **MERN stack** apps with MongoDB, Express, React and Node.js.
+- 🧠 I’m learning how **generative AI and multi-agent systems** can help people search documents and coordinate tasks.
+- 🏅 I’ve completed **Networking Devices and Initial Configuration** through Cisco and **Generative AI** through Udemy.
+- 🤝 I’m [open to internships and collaborations](mailto:gopinath2112007@gmail.com) in **AI engineering and full-stack development**.
 
 ## 🛠️ Tech stack & tools
 
