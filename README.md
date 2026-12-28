@@ -1,14 +1,51 @@
-![Gobinath B — AI/ML and full-stack developer in Chennai, India](./banner.svg)
+![Gobinath B • AI/ML and full-stack development • Chennai](./banner.svg)
+
+![Pixel art of a developer coding at dusk as three drones cross the Chennai skyline](./night.gif)
+
+![Hi, I’m Gobinath. I build web apps and teach virtual drones to search together.](./intro.svg)
 
 <p align="center">
 <a href="https://gobinath-b-studio.vercel.app/"><img src="./portfolio.svg" alt="Portfolio" height="34"></a> <a href="https://gobinath-b-studio.vercel.app/resume.pdf"><img src="./resume.svg" alt="Résumé" height="34"></a> <a href="https://linkedin.com/in/gobinath-b-08a596326"><img src="./linkedin.svg" alt="LinkedIn" height="34"></a> <a href="mailto:gopinath2112007@gmail.com"><img src="./email.svg" alt="Email" height="34"></a>
 </p>
 
-## Hi, I’m Gobinath 👋
+## 👨‍💻 Who am I?
 
-I study AI and machine learning at **Sri Sairam Institute of Technology** in Chennai. I like building tools that let people see what a model is doing, from a résumé match that explains missing skills to a 3D view of drones searching a disaster zone.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### What I’m working on
+### 👋 A little about me
+
+I’m **Gobinath B**, an AI and machine learning student at **Sri Sairam Institute of Technology** in Chennai.
+
+I like seeing what a model gets wrong. When a classifier misreads a digit, I want to see the handwriting. When two drones cover the same ground, I want to watch their paths.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔭 On my desk
+
+**Building** · A 3D search simulator for teams of drones.
+
+**Learning** · How agents share a search area and how to stream their decisions to a browser.
+
+**Open to** · Collaborations on simulations, document search and data visualization.
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech stack & tools
+
+![Python, PyTorch, FastAPI, TypeScript, React, Node.js, PostgreSQL, MongoDB, Docker and Git](https://skillicons.dev/icons?i=python,pytorch,fastapi,ts,react,nodejs,postgres,mongodb,docker,git&theme=dark)
+
+| Area | What I use |
+| --- | --- |
+| Machine learning | Python, PyTorch, scikit-learn, pandas |
+| Interfaces & visualization | TypeScript, React, Three.js, Streamlit |
+| APIs & storage | FastAPI, Node.js, Express, PostgreSQL, MongoDB |
+
+## 🚀 What I build
 
 **[SwarmRL](https://github.com/B-Gobinath2007/SwarmRL-3D-Drone-Swarm-Simulator)** · How can 50 drones search a disaster zone without covering the same ground twice?
 
@@ -30,23 +67,24 @@ I’m exploring that question with multi-agent reinforcement learning. A PyTorch
 - **[Leaf disease classification](https://github.com/B-Gobinath2007/Plant-Leaf-Disease-Prediction-Using-Deep-Learning)** — Upload a leaf in the local Streamlit app and compare its predicted class with the sample image.
 - **[Credit card fraud detection](https://github.com/B-Gobinath2007/credit_card_fraud_detection)** — Follow a sample transaction through a random forest trained with oversampling to address class imbalance.
 
-### Tools I use
+## 📊 GitHub activity
 
-![Python, PyTorch, FastAPI, TypeScript, React, Node.js, PostgreSQL, MongoDB, Docker and Git](https://skillicons.dev/icons?i=python,pytorch,fastapi,ts,react,nodejs,postgres,mongodb,docker,git&theme=dark)
+![Contributions, active days and longest streak over the past year](./activity.svg)
 
-<details>
-<summary>Experience, education and certifications</summary>
+## 🏆 Achievements & certifications
 
-- **AI intern · Kaashiv InfoTech** — Data preparation and model evaluation, starting June 2026.
-- **Full-stack intern · PK Placement Services Ltd** — Responsive pages and backend integration, January–March 2026.
-- **B.E. in Artificial Intelligence and Machine Learning** — Sri Sairam Institute of Technology, expected 2028.
-- **Cisco** — Networking Devices and Initial Configuration
-- **Udemy** — Generative AI
+| Highlight | Details |
+| --- | --- |
+| [Digit recognition experiment](https://github.com/B-Gobinath2007/digit-recognition-project) | 93.12% accuracy on 1,250 held-out examples |
+| Cisco | Networking Devices and Initial Configuration |
+| Udemy | Generative AI |
 
-</details>
+## 🌱 My developer journey
 
-### GitHub activity · Past year
+- **Jan–Mar 2026 · PK Placement Services Ltd** — Built responsive pages and connected them to backend services during my full-stack internship.
+- **Started Jun 2026 · Kaashiv InfoTech** — Worked on data preparation and model evaluation as an AI intern.
+- **Expected 2028 · Sri Sairam Institute of Technology** — B.E. in Artificial Intelligence and Machine Learning.
 
-![Contributions, active days and longest streak in the displayed period](./activity.svg)
+## 🤝 Let’s build together
 
-Interested in drone simulation or document search? [Let’s compare notes.](mailto:gopinath2112007@gmail.com)
+Have a simulation you want to visualize or a dataset you want to explore? [Tell me what you’re working on.](mailto:gopinath2112007@gmail.com)
