@@ -38,7 +38,7 @@ s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 494"><rect width="9
 def label(x,y,v,size=16,color='#ecf2fc',weight=400):
     s.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}">{v}</text>')
 s.append('<path d="M330 26v136M630 26v136" stroke="#2a3548"/><circle cx="480" cy="67" r="41" stroke="#c7b8ff" stroke-width="5" fill="none"/><circle cx="480" cy="26" r="14" fill="#0d1117"/><path fill="#ffa4d3" d="M479 13Q494 26 484 34Q468 39 472 20L476 25Q481 22 479 13Z"/>')
-for x,val,title,sub in [(175,sum(counts.values()),'Total Contributions','Jul 25, 2025 – '+today.strftime('%b %d, %Y')),(480,len(current),'Current Streak',span(current)),(785,len(best),'Longest Streak',span(best))]:
+for x,val,title,sub in [(175,sum(counts.values()),'Lifetime Contributions','Jul 25, 2025 – '+today.strftime('%b %d, %Y')),(480,len(current),'Current Streak (days)',span(current)),(785,len(best),'Longest Streak (days)',span(best))]:
     label(x,79,f'{val:,}',34,pink if x==480 else blue,700)
     label(x,128,title,17,purple if x==480 else '#ecf2fc',700)
     label(x,153,sub,14,'#aabbd1')
