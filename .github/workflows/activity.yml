@@ -1,5 +1,8 @@
 name: Refresh public activity
 on:
+  push:
+    branches: [main]
+    paths: ['activity.py', '.github/workflows/activity.yml']
   workflow_dispatch:
   schedule:
     - cron: "17 4 * * *"
