@@ -1,27 +1,52 @@
-# 💫 About Me:
-## 👋 Hello World! I'm Gobinath<br><br>💻 Passionate Developer | 🚀 Problem Solver | 📚 Lifelong Learner  <br><br>✨ Turning ideas into real-world applications <br> <br>🔥 Strong interest in AI, Machine Learning & Web Development  <br><br>🎯 Goal: Become a skilled developer and build impactful projects  <br><br>💡 I love creating clean, responsive, and user-friendly applications  <br><br>⚡ Exploring Python, Full Stack Development, and Cloud Technologies  <br><br>🧠 Currently learning:<br>- Machine Learning & AI Projects  <br>- Backend Development (Node.js)  <br>- Data Structures & Problem Solving  <br><br>🌱 Improving every day in coding, communication, and logical thinking  <br><br>🤝 Always ready to learn, collaborate, and grow  <br><br>✨ "Consistency is my superpower — I learn, build, and improve every day!"
+![Gobinath B — AI/ML and full-stack developer in Chennai, India](./banner.svg)
 
+<p align="center">
+  <a href="https://gobinath-b-studio.vercel.app/"><strong>Portfolio</strong></a> ·
+  <a href="https://gobinath-b-studio.vercel.app/resume.pdf">Résumé</a> ·
+  <a href="https://linkedin.com/in/gobinath-b-08a596326">LinkedIn</a> ·
+  <a href="mailto:gopinath2112007@gmail.com">Email</a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/gobinath-b-08a596326) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@gopigopinath7172) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@GOBINATH B) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gopinath2112007@gmail.com) 
+## Hi, I’m Gobinath 👋
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=B-Gobinath2007&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=B-Gobinath2007&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=B-Gobinath2007&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I study AI and machine learning at **Sri Sairam Institute of Technology** in Chennai. I like building tools that let people see what a model is doing, from a résumé match that explains missing skills to a 3D view of drones searching a disaster zone.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=B-Gobinath2007&theme=transparent&no-frame=false&no-bg=false&margin-w=4)
+### What I’m working on
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**[SwarmRL](https://github.com/B-Gobinath2007/SwarmRL-3D-Drone-Swarm-Simulator)** · How can 50 drones search a disaster zone without covering the same ground twice?
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=B-Gobinath2007&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I’m exploring that question with multi-agent reinforcement learning. A PyTorch training pipeline teaches the drones to coordinate, and a FastAPI WebSocket connection streams their movements into a Three.js simulation.
 
----
-[![](https://visitcount.itsvg.in/api?id=B-Gobinath2007&icon=7&color=0)](https://visitcount.itsvg.in)
+### Try my projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| [ArchintX Careers ↗](https://archintx-skill-advisor.vercel.app/) | [Gobinath B Studio ↗](https://gobinath-b-studio.vercel.app/) |
+| :--- | :--- |
+| [![ArchintX job search and filters](./archintx-skill-advisor.png)](https://archintx-skill-advisor.vercel.app/) | [![My personal portfolio homepage](./gobinath-b-studio.png)](https://gobinath-b-studio.vercel.app/) |
+| Compare a résumé with an open role and see which skills are missing. [View source](https://github.com/B-Gobinath2007/archintx-skill-advisor) | Explore my projects, experience and services on a site built with React and TypeScript. [View source](https://github.com/B-Gobinath2007/gobinath-b-studio) |
+
+### More experiments
+
+- [Plant leaf classification](https://github.com/B-Gobinath2007/Plant-Leaf-Disease-Prediction-Using-Deep-Learning) — Predict plant diseases from leaf images using deep learning.
+- [Credit card fraud detection](https://github.com/B-Gobinath2007/credit_card_fraud_detection) — Explore how transaction data can help identify suspicious payments.
+- [Object detection](https://github.com/B-Gobinath2007/object-detection--YOLO-Streamlit) — Visualize YOLO predictions in a Streamlit app.
+
+### Tools I use
+
+![Python, PyTorch, FastAPI, TypeScript, React, Node.js, PostgreSQL, MongoDB, Docker and Git](https://skillicons.dev/icons?i=python,pytorch,fastapi,ts,react,nodejs,postgres,mongodb,docker,git&theme=dark)
+
+<details>
+<summary>Experience, education and credentials</summary>
+
+- **AI intern · Kaashiv InfoTech** — Data preparation and model evaluation, starting June 2026.
+- **Full-stack intern · PK Placement Services Ltd** — Responsive pages and backend integration, January–March 2026.
+- **B.E. in Artificial Intelligence and Machine Learning** — Sri Sairam Institute of Technology, expected 2028.
+- **Cisco** — Networking Devices and Initial Configuration
+- **Udemy** — Generative AI
+
+</details>
+
+### GitHub activity · Past year
+
+![Contributions, active days and longest streak in the displayed period](./activity.svg)
+
+Interested in drone simulation or document search? [Let’s compare notes.](mailto:gopinath2112007@gmail.com)
